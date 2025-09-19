@@ -1,8 +1,6 @@
-# Vicinae Extension
+# Vicinae **Pass** Extension
 
-Congratulations on generating your new Vicinae extension!
-
-You can install the required dependencies and run your extension in development mode like so:
+You can install the required dependencies and run the extension:
 
 ```bash
 npm install
